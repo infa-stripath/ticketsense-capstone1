@@ -1,0 +1,4 @@
+# keeps the key and environment off GitHub
+.env
+.venv/
+__pycache__/
