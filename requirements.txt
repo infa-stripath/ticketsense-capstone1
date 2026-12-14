@@ -1,0 +1,5 @@
+fastapi[standard]
+openai
+pydantic
+httpx
+python-dotenv
